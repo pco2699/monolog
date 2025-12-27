@@ -1,0 +1,23 @@
+{
+  "name": "monolog",
+  "description": "E Ink-optimized journaling app with Gemini AI integration.",
+  "keywords": [
+    "go",
+    "journal",
+    "ai",
+    "gemini",
+    "templ",
+    "htmx"
+  ],
+  "env": {
+    "GEMINI_API_KEY": {
+      "description": "API Key for Google Gemini AI",
+      "required": true
+    }
+  },
+  "buildpacks": [
+    {
+      "url": "https://github.com/gliderlabs/heroku-buildpack-go"
+    }
+  ]
+}
